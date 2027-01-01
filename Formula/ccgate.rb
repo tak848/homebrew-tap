@@ -5,21 +5,21 @@
 class Ccgate < Formula
   desc "LLM-powered PermissionRequest hook for coding agents (e.g. Claude Code)"
   homepage "https://github.com/tak848/ccgate"
-  version "0.11.2"
+  version "0.11.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/tak848/ccgate/releases/download/v0.11.2/ccgate-darwin-amd64.tar.gz"
-      sha256 "5be58085f841c73708277d05dffbdf45f3bbbfcb96030c38b9e93825f37ce75d"
+      url "https://github.com/tak848/ccgate/releases/download/v0.11.3/ccgate-darwin-amd64.tar.gz"
+      sha256 "fce8c08362bd46f71b78fe33856954c09a59cab90c1cdae235a6c45f96c229e0"
 
       define_method(:install) do
         bin.install "ccgate"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/tak848/ccgate/releases/download/v0.11.2/ccgate-darwin-arm64.tar.gz"
-      sha256 "6cad27c434f99cc84250474e942deb04c9a42d6312b58b36785a6b8eb2c2a2e4"
+      url "https://github.com/tak848/ccgate/releases/download/v0.11.3/ccgate-darwin-arm64.tar.gz"
+      sha256 "2dfbd6e86160fc3c27d858f011162046bb9eda9b73687131617456c75aad490b"
 
       define_method(:install) do
         bin.install "ccgate"
@@ -29,15 +29,15 @@ class Ccgate < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tak848/ccgate/releases/download/v0.11.2/ccgate-linux-amd64.tar.gz"
-      sha256 "42110fb8819bea7aff819e972ff88d8e0e971c8836a66b950997f2a92fea127b"
+      url "https://github.com/tak848/ccgate/releases/download/v0.11.3/ccgate-linux-amd64.tar.gz"
+      sha256 "f45b12e5e47035f71d7c11c063cfedd423b09f16757d7d2ff245640c9bc97450"
       define_method(:install) do
         bin.install "ccgate"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tak848/ccgate/releases/download/v0.11.2/ccgate-linux-arm64.tar.gz"
-      sha256 "235606bf43cd9845d59f04cd80c1c627e4b1d1c80daf6c8867ca765a61449b68"
+      url "https://github.com/tak848/ccgate/releases/download/v0.11.3/ccgate-linux-arm64.tar.gz"
+      sha256 "ea58e78e0b41daad37e6fb0894efa5686ecbb5abc57cc303c57443d11f944806"
       define_method(:install) do
         bin.install "ccgate"
       end
