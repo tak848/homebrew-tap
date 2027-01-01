@@ -1,7 +1,9 @@
 name: Auto-merge formula update PRs
 
+# Formula pull requests come from a branch of this repository, so pull_request
+# already gets a writable GITHUB_TOKEN. Forks get a read-only one.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, synchronize]
 
 permissions:
